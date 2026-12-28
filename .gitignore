@@ -1,0 +1,11 @@
+.venv-hfm/
+build/
+runs/
+data/
+__pycache__/
+.pytest_cache/
+*.pyc
+CMakeCache.txt
+CMakeFiles/
+.vscode/
+.idea/
