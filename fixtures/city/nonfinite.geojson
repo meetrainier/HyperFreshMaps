@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "NONFINITE",
+      "properties": {
+        "kind": "road"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            "NaN",
+            40.43022363450861
+          ],
+          [
+            -86.9073486328125,
+            40.43022363450861
+          ]
+        ]
+      }
+    }
+  ]
+}
