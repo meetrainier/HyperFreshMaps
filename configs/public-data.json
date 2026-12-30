@@ -1,0 +1,12 @@
+{
+  "monaco": {
+    "url": "https://download.geofabrik.de/europe/monaco-latest.osm.pbf",
+    "bbox": [7.405, 43.721, 7.442, 43.753],
+    "zooms": "14:17"
+  },
+  "west-lafayette": {
+    "url": "https://download.geofabrik.de/north-america/us/indiana-latest.osm.pbf",
+    "bbox": [-86.94, 40.41, -86.89, 40.45],
+    "zooms": "14:17"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "seed": 2601,
+  "origin_z16_xyz_corner": [
+    16947,
+    24708
+  ],
+  "origin_lon_lat": [
+    -86.9073486328125,
+    40.43022363450861
+  ],
+  "local_projection": "WGS84 azimuthal equidistant, centered at the published corner",
+  "local_study_bounds_m": [
+    -2000,
+    -2000,
+    2000,
+    2000
+  ],
+  "courtyard_center_lon_lat": [
+    -86.90652369357626,
+    40.43085401846061
+  ],
+  "z17_base_ids": [
+    "B1",
+    "B2",
+    "B3",
+    "B5",
+    "R1",
+    "W1"
+  ],
+  "expected_core_coverage_z17": {
+    "B1": 1,
+    "B2": 4,
+    "INSIDE": 1,
+    "TWO": 2,
+    "EDGE": 1
+  },
+  "facts": [
+    "B3 excludes its courtyard center. R1 crosses the z17 boundary at the origin.",
+    "COVER contains an entire tile. MP contains two separate polygons in one tile.",
+    "TINY has positive source area but collapses when snapped to the tile grid.",
+    "BOW self-intersects. NONFINITE supplies a string because NaN is not valid JSON.",
+    "SOLE is B1 alone. SOLE-DELETED has an empty tile inventory."
+  ]
+}

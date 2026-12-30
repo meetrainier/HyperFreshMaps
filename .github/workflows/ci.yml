@@ -1,0 +1,15 @@
+name: Phase 1
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Provision toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y g++ make cmake ninja-build pkg-config libgtest-dev libgeos-dev libproj-dev proj-bin proj-data libprotobuf-dev protobuf-compiler nlohmann-json3-dev gdal-bin python3.12-venv
+          python3.12 -m venv .venv-hfm
+          .venv-hfm/bin/pip install -r requirements-phase1.txt
+      - name: Build and verify offline fixtures
+        run: make doctor verify-1 demo-1 verify-sanitizer
